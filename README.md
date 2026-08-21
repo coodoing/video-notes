@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # NotesAI
@@ -44,7 +46,7 @@ http://localhost:8080/
 ## 启动运行（非docker版）
 1、clone项目(同上)
 
-2、下载安装依赖ffmpeg，nodejs
+2、下载安装依赖ffmpeg，nodejs，Python
 
 3、进入notes-server目录，启动后端项目
 ```bash
@@ -71,5 +73,3 @@ npm run serve
 <img src="./images/onepage_step2.png">
 
 ### 3、主题及润色
-
-
